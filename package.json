@@ -15,6 +15,9 @@
   "keywords": [],
   "author": "Frank Villanueva <frank05111996@gmail.com>",
   "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "bugs": {
     "url": "https://github.com/Frank-0511/react-shop/issues"
   },
@@ -24,7 +27,7 @@
     "axios": "^0.34.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-router-dom": "^6.3.0"
+    "react-router-dom": "^7.18.2"
   },
   "devDependencies": {
     "@babel/core": "^7.29.6",
